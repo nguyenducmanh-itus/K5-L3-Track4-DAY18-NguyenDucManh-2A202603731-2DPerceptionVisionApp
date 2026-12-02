@@ -1,0 +1,86 @@
+{
+  "checkpoint": "models\\image_classifier.pth",
+  "checkpoint_epoch_selected_by_validation": 2,
+  "checkpoint_validation_accuracy": 0.946551724137931,
+  "test_images": 575,
+  "correct": 539,
+  "errors": 36,
+  "accuracy": 0.9373913043478261,
+  "macro_precision": 0.9439467853574693,
+  "macro_recall": 0.9380723363085544,
+  "macro_f1": 0.9395526986890593,
+  "per_class": {
+    "burj_khalifa": {
+      "support": 58,
+      "precision": 0.9622641509433962,
+      "recall": 0.8793103448275862,
+      "f1": 0.9189189189189189
+    },
+    "chichen_itza": {
+      "support": 51,
+      "precision": 1.0,
+      "recall": 0.9411764705882353,
+      "f1": 0.9696969696969697
+    },
+    "christ_the_reedemer": {
+      "support": 48,
+      "precision": 0.8823529411764706,
+      "recall": 0.9375,
+      "f1": 0.9090909090909091
+    },
+    "eiffel_tower": {
+      "support": 58,
+      "precision": 0.8382352941176471,
+      "recall": 0.9827586206896551,
+      "f1": 0.9047619047619048
+    },
+    "great_wall_of_china": {
+      "support": 59,
+      "precision": 0.890625,
+      "recall": 0.9661016949152542,
+      "f1": 0.9268292682926829
+    },
+    "machu_pichu": {
+      "support": 59,
+      "precision": 0.9473684210526315,
+      "recall": 0.9152542372881356,
+      "f1": 0.9310344827586206
+    },
+    "pyramids_of_giza": {
+      "support": 56,
+      "precision": 0.9821428571428571,
+      "recall": 0.9821428571428571,
+      "f1": 0.9821428571428571
+    },
+    "roman_colosseum": {
+      "support": 59,
+      "precision": 1.0,
+      "recall": 0.9322033898305084,
+      "f1": 0.9649122807017544
+    },
+    "statue_of_liberty": {
+      "support": 36,
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1": 0.8888888888888888
+    },
+    "stonehenge": {
+      "support": 30,
+      "precision": 0.9354838709677419,
+      "recall": 0.9666666666666667,
+      "f1": 0.9508196721311476
+    },
+    "taj_mahal": {
+      "support": 24,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "venezuela_angel_falls": {
+      "support": 37,
+      "precision": 1.0,
+      "recall": 0.8648648648648649,
+      "f1": 0.927536231884058
+    }
+  }
+}

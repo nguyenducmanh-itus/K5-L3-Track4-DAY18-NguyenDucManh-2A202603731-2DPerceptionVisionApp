@@ -1,0 +1,13 @@
+true\predicted,burj_khalifa,chichen_itza,christ_the_reedemer,eiffel_tower,great_wall_of_china,machu_pichu,pyramids_of_giza,roman_colosseum,statue_of_liberty,stonehenge,taj_mahal,venezuela_angel_falls
+burj_khalifa,51,0,0,3,0,0,1,0,3,0,0,0
+chichen_itza,0,48,0,1,1,0,0,0,0,1,0,0
+christ_the_reedemer,1,0,45,0,2,0,0,0,0,0,0,0
+eiffel_tower,1,0,0,57,0,0,0,0,0,0,0,0
+great_wall_of_china,0,0,1,1,57,0,0,0,0,0,0,0
+machu_pichu,0,0,2,1,2,54,0,0,0,0,0,0
+pyramids_of_giza,0,0,0,0,0,0,55,0,1,0,0,0
+roman_colosseum,0,0,0,3,0,1,0,55,0,0,0,0
+statue_of_liberty,0,0,1,2,1,0,0,0,32,0,0,0
+stonehenge,0,0,0,0,0,1,0,0,0,29,0,0
+taj_mahal,0,0,0,0,0,0,0,0,0,0,24,0
+venezuela_angel_falls,0,0,2,0,1,1,0,0,0,1,0,32

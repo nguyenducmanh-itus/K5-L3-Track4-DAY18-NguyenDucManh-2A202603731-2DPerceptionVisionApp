@@ -1,0 +1,14 @@
+class,total,train,val,test
+burj_khalifa,390,273,59,58
+chichen_itza,340,238,51,51
+christ_the_reedemer,323,226,49,48
+eiffel_tower,391,274,59,58
+great_wall_of_china,392,274,59,59
+machu_pichu,393,275,59,59
+pyramids_of_giza,372,260,56,56
+roman_colosseum,394,276,59,59
+statue_of_liberty,238,166,36,36
+stonehenge,204,143,31,30
+taj_mahal,158,110,24,24
+venezuela_angel_falls,251,176,38,37
+TOTAL,3846,2691,580,575
